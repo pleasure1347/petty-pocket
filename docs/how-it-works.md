@@ -16,6 +16,7 @@ One section per feature: what happens, a small diagram, the code that matters, a
 - [First open and demo mode](#first-open-and-demo-mode)
 - [Backup, restore and clear](#backup-restore-and-clear)
 - [Offline and updates](#offline-and-updates)
+- [Publishing](#publishing)
 - [Tests](#tests)
 
 ## The layers
@@ -248,6 +249,18 @@ new version:   "A new version is ready  [Update]"  --> switches when you tap it
 A new version never replaces the app while it's open, so a half-typed entry can't be lost to a reload.
 
 This part needs `https` or `localhost`. On another address, such as `http://192.168.1.20:4757` over your own Wi-Fi, the app works but can't be installed or opened offline.
+
+## Publishing
+
+```
+git push --> GitHub runs npm test --ok--> npm run build --> GitHub Pages --> phones: "A new version is ready  [Update]"
+                      |
+                      +--fails--> nothing is published, the last good version stays online
+```
+
+The steps are in [`pages.yml`](../.github/workflows/pages.yml). The app uses relative addresses (`base: './'`), so the same build works in the folder `/petty-pocket/` on GitHub Pages and on localhost.
+
+Only the app is published. Entries stay on each person's device, and an update doesn't touch them.
 
 ## Tests
 

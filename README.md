@@ -4,6 +4,14 @@ A personal expense tracker for phone and PC. It opens with one number: what's le
 
 It works offline, needs no account, and keeps your data on your own device. Amounts are in Malaysian ringgit (RM).
 
+## Use it
+
+Open **https://pleasure1347.github.io/petty-pocket/** and install it, so it opens like an app and works offline:
+
+- **iPhone**: in Safari, tap Share, then Add to Home Screen. Do this before you log anything, because what you log in Safari doesn't move into the app.
+- **Android**: in Chrome, open the menu and choose Install app or Add to Home screen.
+- **PC**: in Chrome or Edge, click the install icon in the address bar.
+
 ## What it does
 
 - **Quick add**: an amount and a category are enough. The date is today, and the payment method is the one you used last.
@@ -19,7 +27,7 @@ It works offline, needs no account, and keeps your data on your own device. Amou
 - **Colours**: five ready-made themes or your own main colour, and a colour for each category.
 - English and 中文, light and dark, four text sizes.
 
-## Run it
+## Run it yourself
 
 You need [Node.js](https://nodejs.org) 22.22 or newer.
 
