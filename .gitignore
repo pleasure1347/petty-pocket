@@ -1,0 +1,32 @@
+# dependencies and build output
+node_modules/
+dist/
+release/
+coverage/
+*.tsbuildinfo
+
+# keys, and the address of anyone's Google Sheet script
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+sheet-url*
+.clasp.json
+
+# real data: backups, exports and bank statements never go in the repo
+*backup*.json
+*.csv
+*.xlsx
+*.pdf
+statements/
+private/
+
+# local tooling
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+test-shots/
